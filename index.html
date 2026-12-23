@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pranav Sonawane's student portfolio showcasing web development skills and projects.">
+  <title>Pranav Sonawane | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <h1>Pranav Sonawane</h1>
+    <div class="header-actions">
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false">🌙 Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p>BCA Student | Aspiring Software Developer</p>
+        <h2>Hello, I'm Pranav.</h2>
+        <p>I enjoy building useful applications and learning technologies that solve real-world problems. I am currently strengthening my web development and Python skills.</p>
+        <a class="button" href="#projects">Explore my work</a>
+      </div>
+      <img class="profile-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='100' fill='%230f172a'/%3E%3Ccircle cx='100' cy='75' r='38' fill='%2338bdf8'/%3E%3Cpath d='M28 190c7-48 35-72 72-72s65 24 72 72' fill='%2338bdf8'/%3E%3C/svg%3E" alt="Illustrated profile avatar representing Pranav Sonawane">
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-intro">I am a final-year Bachelor of Computer Applications (BCA) student with an interest in Python, Django and web development. I like exploring new tools, improving my problem-solving abilities and turning ideas into practical academic projects. My goal is to begin my career in software development and continue learning through hands-on experience.</p>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">My Skills</h2>
+      <p class="section-intro">Technologies and concepts I have studied or used in academic work:</p>
+      <ul class="skills"><li>Python</li><li>Django</li><li>HTML5</li><li>CSS3</li><li>SQL</li><li>JavaScript (Basics)</li><li>Git (Learning)</li></ul>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Academic Projects</h2>
+      <p class="section-intro">A few projects that reflect my learning and development journey.</p>
+      <div class="cards">
+        <article class="card"><h3>Citizen Document System</h3><p>A Django-based academic project concept for managing citizen profiles and document-related requests through a web portal.</p><span class="tag">Python · Django · HTML · CSS</span></article>
+        <article class="card"><h3>HastaTalks</h3><p>An ongoing project idea exploring AI-assisted Indian Sign Language recognition and communication using a camera-based interface.</p><span class="tag">Python · OpenCV · MediaPipe · Django</span></article>
+        <article class="card"><h3>HTML Portfolio</h3><p>A responsive, multi-section personal portfolio page created as part of my Web Development Winter Internship.</p><span class="tag">HTML5 · CSS3 · JavaScript</span></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-intro">Have an opportunity or a project idea? Use this form to check your details.</p>
+      <form id="contactForm" novalidate>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" autocomplete="name" required>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+        <button type="submit">Validate Message</button>
+        <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pranav Sonawane. Created for the Web Development Winter Internship.</p>
+    <p><a href="#home">Back to top</a></p>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
